@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block structured_data %}{% endblock %}
+{% block main %}
+<main id="inhalt" class="container impressum-page">
+  <header class="legal-heading">
+    <a class="text-link" href="/">← {{ legal_page.back_label }}</a>
+    <p class="eyebrow">{{ legal_page.eyebrow }}</p>
+    <h1>{{ legal_page.title }}</h1>
+    <p class="impressum-intro">{{ legal_page.intro }}</p>
+  </header>
+  {% if seo.preview or legal_page.status|default('') == 'draft' %}<aside class="legal-source"><p>{{ legal_page.notice }}</p></aside>{% endif %}
+  <div class="impressum-layout">
+    <aside class="impressum-toc" aria-label="{{ legal_page.toc_label }}">
+      <p>{{ legal_page.toc_label }}</p>
+      <ul>{% for section in legal_page.sections %}<li><a href="#{{ section.id }}">{{ section.title }}</a></li>{% endfor %}</ul>
+    </aside>
+    <div class="impressum-sections">
+      {% for section in legal_page.sections %}
+      <section id="{{ section.id }}" class="impressum-section{% if section.credit|default(false) %} agency-credit{% endif %}" aria-labelledby="heading-{{ section.id }}">
+        <h2 id="heading-{{ section.id }}">{{ section.title }}</h2>
+        {% for paragraph in section.paragraphs %}<p>{{ paragraph }}</p>{% endfor %}
+        {% if 'items' in section %}<ul class="legal-checklist">{% for item in section['items'] %}<li>{{ item }}</li>{% endfor %}</ul>{% endif %}
+        {% if section.contact is defined %}<dl class="legal-contact">{% for item in section.contact %}<div><dt>{{ item.label }}</dt><dd>{% if item.href %}<a href="{{ item.href }}">{{ item.text }}</a>{% else %}{{ item.text }}{% endif %}</dd></div>{% endfor %}</dl>{% endif %}
+      </section>
+      {% endfor %}
+    </div>
+  </div>
+</main>
+{% endblock %}

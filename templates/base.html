@@ -1,0 +1,40 @@
+{% macro icon(name) -%}
+<svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+{% if name == 'phone' %}<path d="M8 3H4a1 1 0 0 0-1 1c0 9.4 7.6 17 17 17a1 1 0 0 0 1-1v-4l-5-2-2 2a15 15 0 0 1-6-6l2-2Z"/>
+{% elif name == 'pin' %}<path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/>
+{% elif name == 'clock' %}<circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/>
+{% elif name == 'document' %}<path d="M14 3H5v18h14V8Zm0 0v5h5M8 12h8M8 16h6"/>
+{% else %}<path d="M4 12h15m-6-6 6 6-6 6"/>{% endif %}
+</svg>
+{%- endmacro %}
+{% macro hours_table() -%}
+<table class="hours-table"><caption class="sr-only">{{ ui.hours }}</caption><tbody>{% for day in opening_hours.days %}<tr><th scope="row">{{ day.name }}</th><td>{% for slot in day.slots %}<span>{{ slot[0] }}–{{ slot[1] }}</span>{% endfor %}</td></tr>{% endfor %}</tbody></table><p class="hours-note">{{ opening_hours.note }}</p>
+{%- endmacro %}
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ seo.title }}</title><meta name="description" content="{{ seo.description }}">
+{% if seo.preview %}<meta name="robots" content="noindex, nofollow">{% endif %}
+<link rel="canonical" href="{{ seo.url }}"><meta property="og:type" content="website"><meta property="og:title" content="{{ seo.title }}"><meta property="og:description" content="{{ seo.description }}"><meta property="og:url" content="{{ seo.url }}"><meta property="og:locale" content="{{ seo.locale }}">{% if seo.og_image %}<meta property="og:image" content="{{ site_url }}{{ seo.og_image }}"><meta property="og:image:alt" content="{{ practice.hero.image_alt }}">{% endif %}
+<meta name="theme-color" content="#245a55"><link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/serif.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="{{ asset_url('/assets/css/style.css') }}">
+{% if current_path in ['/', '/kontakt/'] %}<link rel="stylesheet" href="{{ asset_url('/assets/vendor/maplibre/maplibre-gl.css') }}"><script src="{{ asset_url('/assets/js/map.js') }}" defer></script>{% endif %}
+{% block structured_data %}<script type="application/ld+json">{{ schema|tojson }}</script>{% endblock %}<script src="{{ asset_url('/assets/js/main.js') }}" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#inhalt">{{ ui.skip }}</a>
+<header class="site-header"><div class="container header-inner">
+<a class="brand" href="/" aria-label="{{ practice.name }}"><span><span class="brand-small">Hausarztpraxis</span><span class="brand-name">{% for part in practice.brand.split('&') %}{{ part|trim }}{% if not loop.last %}<span class="brand-amp"> &amp; </span>{% endif %}{% endfor %}</span></span></a>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">{{ ui.menu }} <span aria-hidden="true">☰</span></button>
+<nav id="navigation" aria-label="{{ ui.menu }}">{% for link in navigation.main %}<a href="{{ link.href }}"{% if current_path == link.href %} aria-current="page"{% endif %}>{{ link.label }}</a>{% endfor %}</nav>
+<a class="header-call" href="{{ practice.phone_uri }}">{{ icon('phone') }}<span>{{ practice.phone }}</span></a>
+</div>
+<div class="quick-access" role="navigation" aria-label="{{ ui.quick_label }}">
+  <a href="{{ practice.phone_uri }}">{{ icon('phone') }}{{ ui.quick_call }}</a>
+  <a href="/#sprechzeiten">{{ icon('clock') }}{{ ui.quick_hours }}</a>
+  <a href="/kontakt/#anfahrt">{{ icon('pin') }}{{ ui.quick_directions }}</a>
+</div></header>
+{% block main %}{% endblock %}
+<footer><div class="emergency-strip"><div class="container emergency-inner"><p>{{ ui.emergency_title }}</p>{% for emergency in practice.emergencies %}<a href="{{ emergency.url }}"><span>{{ emergency.label }}</span><strong>{{ emergency.number }} ↗</strong></a>{% endfor %}</div></div><div class="footer-main container"><div><a class="footer-brand" href="/">{{ practice.brand }}</a><p>{{ ui.footer_line }}<br>{{ practice.street }} · {{ practice.postal_code }} {{ practice.city }}</p></div><div class="footer-links">{% for link in navigation.main %}<a href="{{ link.href }}"{% if current_path == link.href %} aria-current="page"{% endif %}>{{ link.label }}</a>{% endfor %}</div></div><div class="footer-bottom container"><p>{{ practice.name }}</p><div>{% for link in navigation.legal %}<a href="{{ link.href }}">{{ link.label }}{% if link.href.startswith('https://') %} <span aria-hidden="true">↗</span>{% endif %}</a>{% endfor %}</div></div><p class="legal-note container">{{ ui.legal_note }}</p>{% if seo.preview %}<p class="preview-note">{{ ui.preview }}</p>{% endif %}</footer>
+</body></html>

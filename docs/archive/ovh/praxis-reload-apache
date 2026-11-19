@@ -1,0 +1,8 @@
+#!/bin/sh
+set -eu
+case " ${RENEWED_DOMAINS:-} " in
+  *" praxis.htpweb.fr "*)
+    /usr/sbin/apache2ctl configtest
+    /usr/bin/systemctl reload apache2
+    ;;
+esac

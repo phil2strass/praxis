@@ -1,0 +1,14 @@
+<section class="container practice-gallery" aria-labelledby="gallery-title">
+  <div class="gallery-intro"><p class="eyebrow">{{ photos.eyebrow }}</p><h2 id="gallery-title">{{ photos.title }}</h2><p>{{ photos.notice }}</p></div>
+  <div class="gallery-grid">
+    {% for photo in photos['items'] %}
+    <figure>
+      <div class="photo-placeholder">
+      <img src="{{ photo.src }}" srcset="{{ photo.small }} 768w, {{ photo.src }} 1536w" sizes="(max-width: 639px) calc(100vw - 40px), {% if loop.first %}90vw{% else %}45vw{% endif %}" alt="{{ photo.alt }}" width="{{ photo.width }}" height="{{ photo.height }}" loading="lazy">
+      <span class="photo-banner">{{ photos.badge }}</span>
+      </div>
+      <figcaption><span>{{ photo.title }}</span></figcaption>
+    </figure>
+    {% endfor %}
+  </div>
+</section>

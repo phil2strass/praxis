@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block structured_data %}{% endblock %}
+{% block main %}
+<main id="inhalt" class="container legal-page">
+  <a class="text-link" href="/">← {{ legal_page.back_label }}</a>
+  <header class="legal-heading">
+    <p class="eyebrow">{{ legal_page.eyebrow }}</p>
+    <h1>{{ legal_page.title }}</h1>
+  </header>
+  <aside class="legal-source">
+    <p>{{ legal_page.notice }}</p>
+  </aside>
+  <article class="legal-copy" aria-label="{{ legal_page.title }}">
+    {% for block in legal_page.blocks %}
+      {% if block.kind == 'heading' %}<h2>{{ block.text }}</h2>
+      {% elif block.kind == 'list' %}<ul>{% for item in block['items'] %}<li>{{ item }}</li>{% endfor %}</ul>
+      {% else %}<p>{{ block.text }}</p>{% endif %}
+    {% endfor %}
+  </article>
+  <a class="text-link" href="/">← {{ legal_page.back_label }}</a>
+</main>
+{% endblock %}

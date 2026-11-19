@@ -1,0 +1,32 @@
+eyebrow: Unsere Praxis
+title: Einblicke in unsere Räume.
+notice: Fotos unserer Praxis folgen in Kürze. Bis dahin sehen Sie hier Platzhalterbilder.
+badge: Foto der Praxis folgt
+items:
+- title: Empfang
+  src: /assets/images/generated/reception.webp
+  small: /assets/images/generated/reception-small.webp
+  alt: Platzhalter für ein Foto unseres Empfangs.
+  width: 1536
+  height: 1024
+- title: Wartebereich
+  src: /assets/images/generated/waiting-room.webp
+  small: /assets/images/generated/waiting-room-small.webp
+  alt: Platzhalter für ein Foto unseres Wartebereichs.
+  width: 1536
+  height: 1024
+- title: Sprechzimmer
+  src: /assets/images/generated/consultation.webp
+  small: /assets/images/generated/consultation-small.webp
+  alt: Platzhalter für ein Foto unseres Sprechzimmers.
+  width: 1536
+  height: 1024
+entrance:
+  title: Unser Eingang
+  notice: Das Foto unseres Eingangs folgt in Kürze. Bitte nutzen Sie für Ihre Anfahrt
+    die Adresse und die Wegbeschreibung auf dieser Seite.
+  src: /assets/images/generated/entrance.webp
+  small: /assets/images/generated/entrance-small.webp
+  alt: Platzhalter für ein Foto unseres Praxiseingangs.
+  width: 1536
+  height: 1024

@@ -1,0 +1,10 @@
+<section id="kontakt" class="container contact-section section-space"><div class="contact-intro"><p class="eyebrow">{{ ui.contact_eyebrow }}</p><h2>{{ ui.contact_title }}</h2><address><p>{{ practice.name }}<br>{{ practice.street }}<br>{{ practice.postal_code }} {{ practice.city }}</p><a class="large-phone" href="{{ practice.phone_uri }}">{{ practice.phone }}</a><a class="email" href="mailto:{{ practice.email }}">{{ practice.email }}</a></address><a class="button" href="{{ practice.directions_url }}">{{ ui.directions }} {{ icon('arrow') }}</a><p class="map-note">{{ ui.external_map }}</p>
+<figure class="entrance-photo">
+  <div class="photo-placeholder">
+  <img src="{{ photos.entrance.src }}" srcset="{{ photos.entrance.small }} 768w, {{ photos.entrance.src }} 1536w" sizes="(max-width: 639px) calc(100vw - 40px), 45vw" alt="{{ photos.entrance.alt }}" width="{{ photos.entrance.width }}" height="{{ photos.entrance.height }}" loading="lazy">
+  <span class="photo-banner">{{ photos.badge }}</span>
+  </div>
+  <figcaption><span>{{ photos.entrance.title }}</span>{{ photos.entrance.notice }}</figcaption>
+</figure></div><div class="contact-details"><h3 id="sprechzeiten" tabindex="-1">{{ ui.hours }}</h3>{{ hours_table() }}<div id="anfahrt" class="transit" tabindex="-1"><h3>{{ ui.transit }}</h3>{% for route in practice.transit %}<div class="transit-route"><span class="transit-badge">{{ route.line }}</span><div><h4>{{ route.stop }}</h4><p>{{ route.description }}</p></div></div>{% endfor %}</div></div></section>
+
+{% include "sections/map.html" %}

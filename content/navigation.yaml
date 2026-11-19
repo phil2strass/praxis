@@ -1,0 +1,18 @@
+main:
+- label: Startseite
+  href: /
+- label: Praxis & Team
+  href: /praxis/
+- label: Leistungen
+  href: /leistungen/
+- label: Ihr Besuch
+  href: /ihr-besuch/
+- label: Kontakt & Anfahrt
+  href: /kontakt/
+legal:
+- label: Impressum
+  href: /impressum/
+- label: Datenschutz
+  href: /datenschutz/
+- label: Barrierefreiheit
+  href: /bfsg/

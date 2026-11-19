@@ -1,0 +1,34 @@
+source: https://praxis-schaefer-stocker.de/
+timezone: Europe/Berlin
+note: … und nach Vereinbarung.
+days:
+- name: Montag
+  schema: Monday
+  slots:
+  - - 08:30
+    - '12:30'
+- name: Dienstag
+  schema: Tuesday
+  slots:
+  - - 08:30
+    - '12:30'
+  - - '15:00'
+    - '18:00'
+- name: Mittwoch
+  schema: Wednesday
+  slots:
+  - - 08:30
+    - '12:30'
+- name: Donnerstag
+  schema: Thursday
+  slots:
+  - - 08:30
+    - '12:30'
+  - - '14:00'
+    - '17:00'
+- name: Freitag
+  schema: Friday
+  slots:
+  - - 08:30
+    - '12:30'
+closures: []

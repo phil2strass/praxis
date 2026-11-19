@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block main %}
+<main id="inhalt">
+  <header class="container page-heading">
+    <div class="breadcrumbs" role="navigation" aria-label="{{ ui.breadcrumbs }}"><a href="/">{{ ui.home }}</a><span aria-hidden="true">/</span><span aria-current="page">{{ page.label }}</span></div>
+    <p class="eyebrow">{{ practice.name }}</p>
+    <h1>{{ page.title }}</h1>
+    <p class="page-intro">{{ page.intro }}</p>
+  </header>
+  {% if current_path == '/kontakt/' %}{% include "sections/closures.html" %}{% endif %}
+  {% for section in page.sections %}{% include "sections/" ~ section ~ ".html" %}{% endfor %}
+  <div class="container page-next"><a class="text-link" href="{{ page.next_url }}">{{ page.next_label }} {{ icon('arrow') }}</a></div>
+</main>
+{% endblock %}

@@ -1,0 +1,152 @@
+title: Datenschutz
+description: 'Informationen zum Datenschutz auf der Website der Hausarztpraxis Schäfer
+  & Stocker: Kontakt, technische Bereitstellung und Ihre Rechte.'
+eyebrow: Rechtliche Informationen
+back_label: Zurück zur Startseite
+intro: Wie diese Website mit Daten umgeht, an wen Sie sich wenden können und welche
+  Rechte Sie haben.
+toc_label: Auf dieser Seite
+source_url: https://praxis-schaefer-stocker.de/datenschutz/
+revised_on: '2026-11-03'
+status: draft
+notice: Entwurf für die neue Website – noch nicht zur Veröffentlichung freigegeben.
+  Hosting, Protokollierung, E-Mail-Dienstleister und Aufbewahrungsfristen müssen vor
+  dem öffentlichen Betrieb ergänzt und rechtlich geprüft werden.
+sections:
+- id: ueberblick
+  title: Datenschutz auf einen Blick
+  paragraphs:
+  - Diese Hinweise betreffen den neuen Internetauftritt der Hausarztpraxis Schäfer
+    & Stocker. Sie ersetzen nicht die gesonderten Datenschutzinformationen zur medizinischen
+    Behandlung.
+  - Der aktuelle Website-Code setzt keine Cookies und nutzt weder Analysedienste noch
+    Werbetracker oder Browser-Speicher. Schriftarten und Bilder werden zusammen mit
+    der Website bereitgestellt. Auf der Start- und Kontaktseite wird eine externe Karte automatisch geladen.
+    Videos oder reCAPTCHA-Dienste werden nicht geladen.
+  - Es gibt keine Kontakt- oder Gesundheitsformulare, Patientenanmeldung und Dokumenten-Uploads.
+    Eine automatisierte Entscheidungsfindung oder ein Profiling findet durch die Website
+    nicht statt.
+- id: verantwortlich
+  title: Verantwortlich und erreichbar
+  paragraphs:
+  - Berufsausübungsgemeinschaft Dr. med. Nora Schäfer und Philipp Stocker GbR
+  - 'Dr. med. Nora Schäfer
+
+    Philipp Stocker
+
+    Opfinger Straße 5
+
+    79114 Freiburg im Breisgau'
+  - Bei Fragen zum Datenschutz oder zur Ausübung Ihrer Rechte können Sie sich an die
+    Praxis wenden.
+  contact:
+  - label: Telefon
+    text: 0761 / 48 47 00
+    href: tel:+49761484700
+  - label: E-Mail
+    text: info@praxis-schaefer-stocker.de
+    href: mailto:info@praxis-schaefer-stocker.de
+- id: seitenaufruf
+  title: Aufruf der Website und Hosting
+  paragraphs:
+  - Beim Abruf einer Website werden technisch notwendige Verbindungsdaten verarbeitet,
+    insbesondere die IP-Adresse und die angeforderte Seite. Je nach Serverkonfiguration
+    können weitere Angaben wie Zeitpunkt, Browserinformationen, Referrer und Antwortstatus
+    in Protokollen erfasst werden.
+  - Zweck ist die Auslieferung und der sichere Betrieb der Website. Für die hierfür
+    erforderliche Verarbeitung kommt Art. 6 Abs. 1 lit. f DSGVO in Betracht; das berechtigte
+    Interesse liegt in der technischen Bereitstellung und Absicherung. Die konkrete
+    Verarbeitung und Interessenabwägung sind anhand der endgültigen Hosting-Konfiguration
+    zu prüfen.
+  - Die öffentliche Hosting-Umgebung ist noch nicht eingerichtet. Betreiber des Hostings,
+    Empfänger, tatsächliche Protokolldaten, Löschfristen und mögliche Übermittlungen
+    in Drittländer stehen deshalb noch nicht abschließend fest. Diese Angaben werden
+    vor Veröffentlichung ergänzt.
+- id: karte
+  title: Interaktive Standortkarte
+  paragraphs:
+  - Auf der Start- und Kontaktseite wird eine interaktive Karte automatisch geladen.
+    Dabei werden Kartenstil, Kartendaten und Kartenbeschriftungen von
+    maps.ideesdesorties.eu abgerufen. Dabei erhält der Kartenserver Ihre IP-Adresse
+    und technische Verbindungsdaten. Der Standort Ihres Geräts wird nicht abgefragt.
+  - Die Darstellung verwendet lokal bereitgestelltes MapLibre GL JS und denselben
+    Kartenstil wie „Idées de sorties en Alsace“. Die Quellenangaben erscheinen in der Karte.
+    Anbieter, Protokollierung und Speicherdauer des Kartendienstes sind vor der endgültigen
+    Freigabe zu ergänzen. Die Adresse und Anfahrtshinweise sind auch ohne Karte verfügbar.
+- id: kontakt
+  title: Kontakt per Telefon oder E-Mail
+  paragraphs:
+  - Die Telefon- und E-Mail-Links öffnen die entsprechende Anwendung auf Ihrem Gerät.
+    Allein der Klick übermittelt noch keine Nachricht an die Praxis. Eine von Ihnen
+    versandte Nachricht enthält die von Ihnen angegebenen Kontakt- und Inhaltsdaten.
+  - Für die Bearbeitung einer allgemeinen Anfrage kommt Art. 6 Abs. 1 lit. f DSGVO
+    in Betracht (Interesse an der Beantwortung). Bei Anfragen zu einem Vertragsverhältnis
+    können Art. 6 Abs. 1 lit. b DSGVO und bei gesetzlichen Pflichten Art. 6 Abs. 1
+    lit. c DSGVO einschlägig sein. Die tatsächlich geltenden Grundlagen und Abläufe
+    sind durch die Praxis zu bestätigen.
+  - Bitte übermitteln Sie keine sensiblen Gesundheitsdaten über unverschlüsselte E-Mail.
+    Klären Sie geeignete Übermittlungswege telefonisch mit der Praxis. Für Gesundheitsdaten
+    gelten zusätzliche Anforderungen, insbesondere nach Art. 9 DSGVO.
+  - Der eingesetzte E-Mail-Anbieter, zugriffsberechtigte Dienstleister und die konkreten
+    Speicher- und Löschregeln müssen noch ergänzt werden. Eine pauschale Löschfrist
+    wird hier nicht behauptet.
+- id: speicherung
+  title: Empfänger und Speicherdauer
+  paragraphs:
+  - Daten sollen nur so lange gespeichert werden, wie sie für den jeweiligen Zweck
+    benötigt werden oder gesetzliche Aufbewahrungspflichten bestehen. Welche Fristen
+    oder Kriterien im konkreten Betrieb gelten, ist vor Veröffentlichung für Serverprotokolle
+    und Kontaktanfragen festzulegen.
+  - Auch ohne Analyse- oder Werbedienste können Hosting-, E-Mail- oder Wartungsanbieter
+    Daten verarbeiten. Die tatsächlichen Empfänger, erforderlichen Vereinbarungen
+    und etwaige Drittlandübermittlungen sind noch zu prüfen. Der Gestaltungscredit
+    HTP WEB allein sagt nichts über einen Zugriff auf personenbezogene Daten aus.
+- id: rechte
+  title: Ihre Rechte
+  paragraphs:
+  - Unter den gesetzlichen Voraussetzungen haben Sie das Recht auf Auskunft, Berichtigung,
+    Löschung, Einschränkung der Verarbeitung und Datenübertragbarkeit (Art. 15–20
+    DSGVO). Nicht jedes Recht gilt uneingeschränkt für jede Verarbeitung.
+  - Beruht eine Verarbeitung auf Ihrer Einwilligung, können Sie diese für die Zukunft
+    widerrufen. Die Rechtmäßigkeit der bis zum Widerruf erfolgten Verarbeitung bleibt
+    davon unberührt (Art. 7 Abs. 3 DSGVO).
+  - Bei einer Verarbeitung auf Grundlage von Art. 6 Abs. 1 lit. e oder f DSGVO können
+    Sie aus Gründen Ihrer besonderen Situation widersprechen (Art. 21 DSGVO). Bitte
+    wenden Sie sich hierzu an die Praxis.
+- id: beschwerde
+  title: Beschwerde bei einer Aufsichtsbehörde
+  paragraphs:
+  - Sie können sich bei einer Datenschutzaufsichtsbehörde beschweren, insbesondere
+    am Ort Ihres gewöhnlichen Aufenthalts, Ihres Arbeitsplatzes oder des vermuteten
+    Verstoßes (Art. 77 DSGVO).
+  - 'Für Baden-Württemberg:
+
+    Der Landesbeauftragte für den Datenschutz und die Informationsfreiheit Baden-Württemberg
+
+    Heilbronner Straße 35
+
+    70191 Stuttgart'
+  - 'Informationen und Beschwerdemöglichkeiten:
+
+    www.baden-wuerttemberg.datenschutz.de'
+  contact:
+  - label: Telefon
+    text: 0711 / 61 55 41 – 0
+    href: tel:+497116155410
+  - label: E-Mail
+    text: poststelle@lfdi.bwl.de
+    href: mailto:poststelle@lfdi.bwl.de
+- id: freigabe
+  title: Vor Veröffentlichung zu ergänzen
+  paragraphs:
+  - Diese Fassung dokumentiert den lokalen Entwicklungsstand. Sie ist noch keine vollständige
+    Datenschutzerklärung für den späteren öffentlichen Betrieb.
+  items:
+  - Vertraglicher Hosting-Anbieter, Anschrift, Serverstandorte und gegebenenfalls
+    Unterauftragnehmer.
+  - Tatsächliche Protokollierung, Zwecke, Rechtsgrundlagen und Löschfristen.
+  - E-Mail- und Wartungsdienstleister, Empfänger, Aufbewahrung und gegebenenfalls
+    Drittlandübermittlungen.
+  - Kontaktdaten einer oder eines Datenschutzbeauftragten, sofern benannt oder erforderlich.
+  - Endgültige Sicherheitskonfiguration einschließlich HTTPS und Abgleich der Erklärung
+    mit dem tatsächlich veröffentlichten Angebot.

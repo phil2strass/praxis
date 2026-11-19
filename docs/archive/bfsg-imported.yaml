@@ -1,0 +1,48 @@
+title: Barrierefreiheit
+description: Barrierefreiheit der Hausarztpraxis Schäfer & Stocker in Freiburg.
+eyebrow: Rechtliche Informationen
+back_label: Zurück zur Startseite
+source_url: https://praxis-schaefer-stocker.de/bfsg/
+imported_on: '2026-11-03'
+notice: Diese Erklärung wurde aus dem bisherigen Praxisauftritt übernommen und beschreibt
+  dessen Stand vom 30.10.2025. Sie ist keine Erklärung zur Barrierefreiheit dieses
+  lokalen Entwurfs. Angaben zu Barrieren und Kontaktstellen sind vor Veröffentlichung
+  zu prüfen.
+blocks:
+- kind: paragraph
+  text: 'Letzte Aktualisierung:
+
+    30.10.2025'
+- kind: paragraph
+  text: 'Diese Erklärung zur Barrierefreiheit gilt für die Website
+
+    https://praxis-schaefer-stocker.de/'
+- kind: paragraph
+  text: 'Diese Website ist mit den Anforderungen des Barrierefreiheitsstärkungsgesetzes
+    (BFSG)
+
+    weitgehend vereinbar. Einzelne Bereiche sind derzeit noch nicht vollständig barrierefrei.'
+- kind: paragraph
+  text: 'Nicht barrierefreie Inhalte:'
+- kind: list
+  items:
+  - Kontrastverhältnisse
+  - Tabsystem „Aktuelles“ auf der Startseite
+- kind: heading
+  text: Unser Engagement für Barrierefreiheit
+- kind: paragraph
+  text: Wir sind stets bemüht, unsere Website kontinuierlich zu verbessern und barrierefrei
+    zu gestalten.
+- kind: paragraph
+  text: 'Sollten Ihnen dennoch Barrieren auffallen oder Sie Probleme bei der Nutzung
+    unserer Website haben,
+
+    bitten wir Sie, uns darüber zu informieren. Ihr Feedback ist uns wichtig, und
+    wir sind bestrebt,
+
+    schnellstmöglich eine Lösung zu finden.'
+- kind: paragraph
+  text: 'Falls Sie auf unserer Website auf Barrieren stoßen oder Informationen benötigen,
+    kontaktieren Sie uns bitte unter:
+
+    bfsg@black-ads.com'

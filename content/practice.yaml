@@ -1,0 +1,71 @@
+name: Hausarztpraxis Schäfer & Stocker
+brand: Schäfer & Stocker
+city: Freiburg im Breisgau
+street: Opfinger Straße 5
+postal_code: '79114'
+phone: 0761 / 48 47 00
+phone_uri: tel:+49761484700
+email: info@praxis-schaefer-stocker.de
+timezone: Europe/Berlin
+source: https://praxis-schaefer-stocker.de/kontakt/
+verified_on: '2026-11-03'
+appointment_url: null
+directions_url: /kontakt/#anfahrt
+hero:
+  eyebrow: Ihre Hausarztpraxis in Freiburg
+  title: Für Ihre Gesundheit.
+  title_accent: Für Sie da.
+  text: Herzlich willkommen in Ihrer Hausarztpraxis in Freiburg. Dr. med. Nora Schäfer
+    und Philipp Stocker sind für Ihre gesundheitlichen Anliegen da.
+  primary: Kontakt & Sprechzeiten
+  secondary: Unsere Praxis kennenlernen
+  image: /assets/images/waiting-room.webp
+  image_small: /assets/images/waiting-room-small.webp
+  image_alt: Wartebereich unserer Praxis mit roten Stühlen, einer Grünpflanze
+    und einem Holztisch mit Informationsbroschüren.
+  image_caption: Unser Wartebereich
+  image_note: Raum für Vertrauen.
+  image_width: 1536
+  image_height: 1024
+patient_services:
+- title: Rezept bestellen
+  description: Für bereits verordnete Dauermedikamente. Wenden Sie sich für Ihre Anfrage
+    telefonisch an uns.
+  url: null
+  fallback_label: Rezepttelefon anrufen
+  icon: document
+- title: Überweisung anfragen
+  description: Sie benötigen eine Überweisung? Besprechen Sie Ihr Anliegen mit unserer
+    Praxis.
+  url: null
+  fallback_label: Praxis anrufen
+  icon: arrow
+- title: Kontakt
+  description: So erreichen Sie uns. Alle Sprechzeiten und Informationen für Ihren
+    Weg zu uns.
+  url: /kontakt/
+  fallback_label: Kontakt & Anfahrt
+  icon: pin
+transit:
+- line: Linie 5
+  stop: Krozinger Straße
+  description: Die Opfinger Straße in Richtung Westen entlanggehen. Nach etwa 200
+    m liegt die Praxis links; der Eingang befindet sich neben dem Supermarkt SMAK
+    2.
+- line: Linie 3
+  stop: Am Lindenwäldle
+  description: Die Opfinger Straße in Richtung Osten entlanggehen. Nach etwa 500 m
+    liegt die Praxis rechts.
+emergencies:
+- label: Lebensbedrohlicher Notfall
+  number: '112'
+  url: tel:112
+- label: Ärztlicher Bereitschaftsdienst
+  number: '116117'
+  url: tel:116117
+
+map:
+  latitude: 47.9930094
+  longitude: 7.8078905
+  style: https://maps.ideesdesorties.eu/styles/normal-v3/style.json
+  coordinate_source: https://www.openstreetmap.org/node/14321238278

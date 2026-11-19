@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block main %}
+<main id="inhalt">
+{% include "sections/closures.html" %}
+{% include "sections/hero.html" %}
+{% include "sections/practical.html" %}
+{% include "sections/news.html" %}
+<section class="container home-overview section-space" aria-labelledby="overview-title">
+  <div class="section-intro">
+    <p class="eyebrow">{{ pages.home.eyebrow }}</p>
+    <h2 id="overview-title">{{ pages.home.title }}</h2>
+    <p>{{ pages.home.text }}</p>
+    <ul class="home-doctors">{% for member in team.members %}<li><span>{{ member.name }}</span><span>{{ member.specialty }}</span></li>{% endfor %}</ul>
+    <a class="text-link" href="/praxis/">{{ pages.home.team_link }} {{ icon('arrow') }}</a>
+  </div>
+  <div class="home-services"><h3>{{ ui.service_eyebrow }}</h3>{% for group in services.groups %}<a href="/leistungen/#leistung-{{ loop.index }}"><span>{{ group.title }}</span>{{ icon('arrow') }}</a>{% endfor %}<a class="text-link" href="/leistungen/">{{ ui.service_more }}</a></div>
+</section>
+<section class="home-visit"><div class="container"><div><p class="eyebrow">{{ visit.eyebrow }}</p><h2>{{ pages.home.visit_title }}</h2><p>{{ visit.intro }}</p></div><a class="button" href="/ihr-besuch/">{{ pages.home.visit_link }} {{ icon('arrow') }}</a></div></section>
+{% include "sections/map.html" %}
+</main>
+{% endblock %}

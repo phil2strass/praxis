@@ -1,0 +1,49 @@
+verified_on: '2026-11-03'
+sources:
+- url: https://praxis-schaefer-stocker.de/
+  scope: Sprechzeiten, Impfhinweis, HZV
+- url: https://praxis-schaefer-stocker.de/kontakt/
+  scope: Adresse, Telefon, E-Mail, Fachrichtungen, ÖPNV
+- url: https://praxis-schaefer-stocker.de/leistungen/
+  scope: Leistungsspektrum
+- url: https://praxis-schaefer-stocker.de/rezept/
+  scope: Rezepttelefon; nicht übernommene Platzhalter X/Y/Z
+- url: https://praxis-schaefer-stocker.de/ueberweisung/
+  scope: Anfragemodalitäten; kein Formular übernommen
+- url: https://praxis-schaefer-stocker.de/impressum/
+  scope: Anbieterangaben zur späteren rechtlichen Prüfung
+- url: https://praxis-schaefer-stocker.de/datenschutz/
+  scope: Bestehende Erklärung betrifft bisherige Technik
+- url: https://praxis-schaefer-stocker.de/bfsg/
+  scope: Bestehende Erklärung, nicht auf den Entwurf übertragbar
+legal_facts:
+  entity_as_published: Berufsausübungsgemeinschsaft Dr. med. Nora Schäfer und Philipp
+    Stocker GbR
+  responsible: Dr. med. Nora Schäfer
+  fax: 0761/76 99 86 11
+  chamber: Landesärztekammer Baden-Württemberg
+to_confirm:
+- Freigegebene Praxis- und Teamfotos mit Nutzungsrechten fehlen. Naturmotiv ist nur
+  ein gekennzeichneter Bildplatzhalter.
+- 'Terminbuchungsbutton der Quelle verweist auf #. Kein Buchungsanbieter bestätigt.'
+- Externe sichere Anbieter für Rezept und Überweisung konfigurieren; bisherige Formulare
+  werden nicht übernommen.
+- Rezeptseite enthält X/Y/Z statt Abholfristen. Keine Fristen übernommen.
+- Urlaubshinweis ohne konkrete Daten oder Vertretung; keine Schließung erfunden.
+- ÖPNV-Angaben vom Praxisauftritt übernommen, vor Veröffentlichung beim Verkehrsverbund
+  prüfen.
+- Impressum, Datenschutz und Barrierefreiheit für neue Technik rechtlich prüfen. Die
+  Texte wurden lokal übernommen und als historischer Stand gekennzeichnet.
+- Schreibweise der Gesellschaft im bestehenden Impressum prüfen.
+- Annahme neuer Patienten, Akutsprechstunde und barrierefreier Zugang nicht bestätigt.
+- 'Impfhinweis ohne Veröffentlichungsdatum: Aktualität vor Freigabe bestätigen.'
+- 'Impressum: vertretungsberechtigte Personen der GbR bestätigen; Registereintrag
+  sowie Umsatzsteuer-/Wirtschafts-Identifikationsnummer prüfen, soweit vorhanden und
+  anzugeben.'
+- 'HTP WEB: Postleitzahl und genaue Anschrift vor Veröffentlichung bestätigen (vom
+  Auftraggeber: 5 rue de Moder, Haguenau).'
+- 'Datenschutz neu formuliert: Hosting-Vertragspartner, Standorte, Logdaten und Löschfristen,
+  Mail-/Wartungsdienstleister, Rechtsgrundlagen, AV-Verträge und Drittlandtransfers
+  bestätigen.'
+- 'Datenschutzbeauftragte: prüfen, ob benannt oder erforderlich; gegebenenfalls Kontaktdaten
+  ergänzen.'

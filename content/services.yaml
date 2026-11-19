@@ -1,0 +1,47 @@
+source: https://praxis-schaefer-stocker.de/leistungen/
+groups:
+- title: Vorsorge & Impfungen
+  description: Gesundheit im Blick behalten.
+  items:
+  - Gesundheitsuntersuchungen
+  - Hautkrebs-Früherkennung
+  - Jugendgesundheitsuntersuchungen
+  - Impfungen nach STIKO-Empfehlungen
+  - Krebsvorsorge einschließlich Beratung zum Lungenkrebsscreening
+- title: Diagnostik
+  description: Beschwerden sorgfältig abklären.
+  items:
+  - Blutentnahme
+  - EKG und Langzeit-EKG
+  - Langzeit-Blutdruckmessung
+  - Ultraschalldiagnostik
+  - Lungenfunktionsuntersuchung (Spirometrie)
+- title: Hausärztliche Begleitung
+  description: Bei akuten und chronischen Beschwerden.
+  items:
+  - 'DMP: Diabetes, KHK, Asthma und COPD'
+  - Hausarztzentrierte Versorgung (HZV)
+  - Heim- und Hausbesuche
+  - Psychosomatische Grundversorgung
+  - Kleine chirurgische Eingriffe und Wundversorgung
+  - Notfallbehandlungen
+- title: Individuelle Leistungen
+  description: Zusätzliche Leistungen nach Rücksprache.
+  items:
+  - Reisemedizinische Beratung und Impfungen
+  - Atteste und Gutachten
+  - HbA1c-Bestimmung und PSA-Test
+  - Individuelle Laboruntersuchungen
+  - Beratung zu Vorsorgevollmacht und Patientenverfügung
+  note: Individuelle Gesundheitsleistungen (IGeL) sind gegebenenfalls selbst zu bezahlen.
+    Bitte sprechen Sie uns zu den Kosten an.
+hzv:
+  title: Ihre Hausarztpraxis als erste Anlaufstelle
+  text: Unsere Praxis nimmt an der hausarztzentrierten Versorgung (HZV) teil. Informationen
+    zur Einschreibung erhalten Sie bei uns.
+  label: Zur HZV nachfragen
+vaccination:
+  title: Grippeschutzimpfung
+  text: Für einen Impftermin wenden Sie sich bitte an unsere Praxis. Wir beraten Sie
+    gerne.
+  label: Kontakt aufnehmen

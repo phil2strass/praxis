@@ -1,0 +1,90 @@
+title: Barrierefreiheit
+description: Informationen zur Zugänglichkeit dieser Website, zu bisherigen Prüfungen
+  und zur Meldung von Barrieren.
+eyebrow: Zugänglichkeit dieser Website
+back_label: Zurück zur Startseite
+intro: Informationen für eine möglichst einfache Nutzung unserer Website – und Hilfe,
+  wenn Sie auf eine Barriere stoßen.
+toc_label: Auf dieser Seite
+status: draft
+revised_on: '2026-11-03'
+notice: Diese Hinweise beschreiben den lokalen Entwicklungsstand der neuen Website
+  vom 03.11.2026. Eine vollständige Prüfung und eine abschließende Konformitätsbewertung
+  stehen noch aus.
+sections:
+- id: geltungsbereich
+  title: Geltungsbereich und Ziel
+  paragraphs:
+  - 'Diese Informationen beziehen sich auf die neue Website der Hausarztpraxis Schäfer
+    & Stocker: Startseite, Praxis & Team, Leistungen, Ihr Besuch, Kontakt & Anfahrt
+    sowie die drei rechtlichen Informationsseiten.'
+  - Bei der Gestaltung orientieren wir uns an den Web Content Accessibility Guidelines
+    (WCAG) 2.2, Konformitätsstufe AA. Eine vollständige Konformität wird damit nicht
+    bestätigt. Diese Seite stellt auch keine abschließende Bewertung gesetzlicher
+    Pflichten dar.
+- id: bedienung
+  title: Hilfen bei der Nutzung
+  paragraphs:
+  - 'Die Website bietet folgende Funktionen, um Inhalte leichter erreichen und lesen
+    zu können:'
+  items:
+  - Ein Sprunglink „Zum Inhalt springen“ am Seitenanfang, der bei Tastaturfokus sichtbar
+    wird.
+  - Sichtbare Fokusmarkierungen und native Bedienelemente für die Navigation und die
+    Leistungsübersicht.
+  - Direkte Zugänge zu Telefon, Sprechzeiten und Anfahrt auf kleinen Bildschirmen.
+  - Beschreibende Alternativtexte für Bilder sowie eine klare Kennzeichnung der vorläufigen
+    KI-Bilder.
+  - Anpassung an unterschiedliche Bildschirmbreiten und Berücksichtigung der Einstellung
+    für reduzierte Bewegung.
+- id: pruefungen
+  title: Bisherige Prüfungen
+  paragraphs:
+  - 'Prüfstand: 03.11.2026. Die Prüfungen wurden während der Entwicklung lokal in
+    Chromium durchgeführt. Sie sind eine technische Selbstprüfung und keine unabhängige
+    Zertifizierung.'
+  items:
+  - Alle acht Seiten wurden bei Bildschirmbreiten von 320, 390, 768, 1024, 1440 und
+    1920 Pixeln auf horizontale Überläufe geprüft. Dabei wurden keine festgestellt.
+  - Interne Links, Sprungziele, Seitenüberschriften und die Kennzeichnung der aktiven
+    Hauptnavigation wurden technisch geprüft.
+  - Die Bedienung des mobilen Menüs einschließlich Schließen mit Escape und die Aktivierung
+    der Leistungsdetails per Tastatur wurden geprüft.
+  - Automatisierte Prüfungen mit axe-core 4.10.3 für die ausgeführten WCAG-A/AA-Regeln
+    meldeten keine Verstöße. Automatische Tests erfassen jedoch nicht alle Barrieren.
+- id: offene-pruefungen
+  title: Was noch geprüft werden muss
+  paragraphs:
+  - 'Die bisherigen Ergebnisse schließen weitere Barrieren nicht aus. Vor der Veröffentlichung
+    sind insbesondere folgende Prüfungen vorgesehen:'
+  items:
+  - Vollständige manuelle Tastaturprüfung aller Seiten und Bedienelemente.
+  - Nutzung mit Screenreadern, beispielsweise NVDA und VoiceOver.
+  - Textvergrößerung auf 200 %, Browserzoom bis 400 % und angepasste Textabstände.
+  - Nutzung auf echten Smartphones und Tablets sowie in weiteren Browsern, insbesondere
+    Safari und Firefox.
+  - Erneute Prüfung nach dem Einfügen der tatsächlichen Praxisfotos und auf dem endgültigen
+    Hosting.
+- id: barriere-melden
+  title: Eine Barriere melden
+  paragraphs:
+  - Wenn Sie Informationen nicht lesen oder eine Funktion nicht bedienen können, wenden
+    Sie sich bitte an die Praxis. Sie können auch telefonisch nach den benötigten
+    Praxisinformationen fragen.
+  - Hilfreich sind die betroffene Seite, eine kurze Beschreibung des Problems und
+    – sofern bekannt – Ihr Gerät, Browser oder verwendetes Hilfsmittel. Bitte senden
+    Sie keine medizinischen Unterlagen oder Gesundheitsdaten mit einer technischen
+    Fehlermeldung.
+  contact:
+  - label: Telefon
+    text: 0761 / 48 47 00
+    href: tel:+49761484700
+  - label: E-Mail
+    text: info@praxis-schaefer-stocker.de
+    href: mailto:info@praxis-schaefer-stocker.de
+- id: praxiszugang
+  title: Zugang zu den Praxisräumen
+  paragraphs:
+  - Diese Seite beschreibt die digitale Zugänglichkeit der Website. Ob und wie die
+    Praxisräume für Ihre individuellen Bedürfnisse zugänglich sind, ist davon getrennt
+    zu betrachten. Bitte klären Sie Fragen zum Zugang telefonisch mit der Praxis.

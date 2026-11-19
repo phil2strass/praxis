@@ -1,0 +1,31 @@
+eyebrow: Ihr Besuch bei uns
+title: 'Gut vorbereitet.
+
+  In Ruhe ankommen.'
+intro: Hier finden Sie die wichtigsten Informationen für Ihren Besuch – von der Kontaktaufnahme
+  bis zum Eingang unserer Praxis.
+steps:
+- title: Vorab Kontakt aufnehmen
+  text: Für Fragen und die Terminvereinbarung erreichen Sie uns telefonisch. Die Sprechzeiten
+    finden Sie auf unserer Kontaktseite.
+  link: /kontakt/#sprechzeiten
+  label: Sprechzeiten ansehen
+- title: Ihr Anliegen vorbereiten
+  text: Notieren Sie sich gerne Ihre Fragen vor dem Besuch. Welche Unterlagen für
+    Ihren Termin benötigt werden, klären Sie bitte bei der Terminvereinbarung.
+  link: null
+  label: null
+- title: Den Weg zu uns finden
+  text: Sie finden uns in der Opfinger Straße 5. Der Eingang liegt direkt neben dem
+    Supermarkt SMAK 2. Hinweise zur Stadtbahn finden Sie auf unserer Kontaktseite.
+  link: /kontakt/#anfahrt
+  label: Anfahrt ansehen
+questions_title: Sie haben noch Fragen?
+questions_text: Sie möchten neu in unsere Praxis kommen, haben ein kurzfristiges Anliegen
+  oder benötigen Unterstützung beim Zugang? Bitte rufen Sie uns an, damit wir die
+  Möglichkeiten mit Ihnen klären können.
+phone_label: Mit der Praxis sprechen
+services_label: Rezept oder Überweisung?
+services_link_label: Zu den Patienteninformationen
+editorial_note: 'Allgemeine Vorbereitungshinweise, keine bestätigten Aufnahmebedingungen
+  oder Vorgaben zu mitzubringenden Unterlagen. Eingang: Quelle practice.yaml.'

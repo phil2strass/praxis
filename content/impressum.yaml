@@ -1,0 +1,90 @@
+title: Impressum
+description: Anbieterangaben und rechtliche Hinweise der Hausarztpraxis Schäfer &
+  Stocker in Freiburg.
+eyebrow: Rechtliche Informationen
+back_label: Zurück zur Startseite
+source_url: https://praxis-schaefer-stocker.de/impressum/
+imported_on: '2026-11-03'
+notice: 'Entwurf zur Freigabe: Die Anbieterangaben wurden aus dem bisherigen Praxisauftritt
+  übernommen und redaktionell überarbeitet. Die rechtliche Prüfung vor Veröffentlichung
+  steht noch aus.'
+intro: Anbieterangaben, berufsrechtliche Informationen und Angaben zur Gestaltung
+  dieser Website.
+toc_label: Auf dieser Seite
+sections:
+- id: anbieter
+  title: Anbieter dieser Website
+  paragraphs:
+  - Berufsausübungsgemeinschaft Dr. med. Nora Schäfer und Philipp Stocker GbR
+  - 'Dr. med. Nora Schäfer
+
+    Philipp Stocker'
+  - 'Opfinger Straße 5
+
+    79114 Freiburg im Breisgau'
+  contact:
+  - label: Telefon
+    text: 0761 / 48 47 00
+    href: tel:+49761484700
+  - label: Telefax
+    text: 0761 / 76 99 86 11
+    href: null
+  - label: E-Mail
+    text: info@praxis-schaefer-stocker.de
+    href: mailto:info@praxis-schaefer-stocker.de
+- id: beruf
+  title: Berufsbezeichnungen
+  paragraphs:
+  - 'Dr. med. Nora Schäfer
+
+    Ärztin · Fachärztin für Innere Medizin'
+  - 'Philipp Stocker
+
+    Arzt · Facharzt für Allgemeinmedizin'
+  - 'Staat der Verleihung der Berufsbezeichnungen: Bundesrepublik Deutschland.'
+- id: kammer
+  title: Kammer und vertragsärztliche Zulassung
+  paragraphs:
+  - 'Zuständige Ärztekammer / Berufsaufsicht:
+
+    Landesärztekammer Baden-Württemberg'
+  - 'Vertragsärztliche Zulassung:
+
+    Kassenärztliche Vereinigung Baden-Württemberg'
+- id: berufsrecht
+  title: Berufsrechtliche Regelungen
+  paragraphs:
+  - Berufsordnung der Landesärztekammer Baden-Württemberg
+  - Gesetz über das Berufsrecht und die Kammern der Heilberufe (Heilberufe-Kammergesetz
+    – HBKG) Baden-Württemberg
+  - 'Die Regelungen sind bei der Landesärztekammer Baden-Württemberg unter „Rechtsgrundlagen“
+    zugänglich:
+
+    https://www.aerztekammer-bw.de/kammerrecht'
+- id: inhalt
+  title: Inhaltlich verantwortlich
+  paragraphs:
+  - 'Dr. med. Nora Schäfer
+
+    Opfinger Straße 5
+
+    79114 Freiburg im Breisgau'
+- id: realisierung
+  title: Gestaltung und Realisierung
+  paragraphs:
+  - 'HTP WEB
+
+    5 rue de Moder
+
+    Haguenau'
+  credit: true
+- id: bilder
+  title: Bilder und Gestaltungselemente
+  paragraphs:
+  - Die derzeit verwendeten Bilder von Empfang, Wartebereich, Sprechzimmer und Gebäudeeingang
+    wurden mit OpenAI image_gen erzeugt. Es handelt sich um vorläufige Illustrationen,
+    nicht um Aufnahmen der tatsächlichen Praxis.
+  - Die Porträtplätze der Ärzte enthalten bis zur Ergänzung echter Fotos ausschließlich
+    Initialen.
+  - Die verwendeten Schriften Noto Sans und Noto Serif stehen unter der SIL Open Font
+    License.

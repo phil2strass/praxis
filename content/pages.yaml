@@ -1,0 +1,56 @@
+home:
+  eyebrow: Hausärztliche Versorgung in Freiburg
+  title: Ihre Gesundheit im Mittelpunkt.
+  text: Dr. med. Nora Schäfer und Philipp Stocker sind Ihre hausärztlichen Ansprechpartner
+    in Freiburg. Lernen Sie die Praxis und unser Leistungsspektrum kennen.
+  team_link: Praxis & Team kennenlernen
+  visit_title: Gut vorbereitet zu Ihrem Besuch.
+  visit_link: Informationen für Ihren Besuch
+items:
+- slug: praxis
+  label: Praxis & Team
+  title: Ihre Hausarztpraxis. Ihre Ansprechpartner.
+  intro: Dr. med. Nora Schäfer und Philipp Stocker – hausärztliche Versorgung mit
+    Fachwissen aus der Inneren Medizin und der Allgemeinmedizin.
+  description: 'Lernen Sie Dr. med. Nora Schäfer und Philipp Stocker kennen: Ihre
+    Hausarztpraxis in Freiburg im Breisgau.'
+  sections:
+  - team
+  - gallery
+  next_url: /leistungen/
+  next_label: Unsere hausärztlichen Leistungen
+- slug: leistungen
+  label: Leistungen
+  title: Hausärztliche Medizin für Sie.
+  intro: 'Vorsorge, Diagnostik und Behandlung: Entdecken Sie das Leistungsspektrum
+    unserer Hausarztpraxis in Freiburg.'
+  description: 'Hausärztliche Leistungen in Freiburg: Vorsorge, Impfungen, Diagnostik,
+    chronische Erkrankungen und individuelle Leistungen.'
+  sections:
+  - services
+  - ongoing
+  next_url: /ihr-besuch/
+  next_label: Ihren Besuch vorbereiten
+- slug: ihr-besuch
+  label: Ihr Besuch
+  title: Gut vorbereitet in unsere Praxis.
+  intro: Informationen zur Kontaktaufnahme, zur Vorbereitung Ihres Besuchs und zu
+    Ihren Anliegen rund um Rezepte und Überweisungen.
+  description: 'Bereiten Sie Ihren Besuch in der Hausarztpraxis Schäfer & Stocker
+    vor: Kontaktaufnahme, Orientierung und Patienteninformationen.'
+  sections:
+  - visit
+  - patients
+  next_url: /kontakt/
+  next_label: Kontakt & Anfahrt ansehen
+- slug: kontakt
+  label: Kontakt & Anfahrt
+  title: So erreichen Sie uns.
+  intro: Telefon, Sprechzeiten und der Weg zu unserer Hausarztpraxis in der Opfinger
+    Straße 5 in Freiburg.
+  description: 'Kontakt und Anfahrt zur Hausarztpraxis Schäfer & Stocker: Telefon,
+    Sprechzeiten, Adresse und Stadtbahnverbindungen in Freiburg.'
+  sections:
+  - contact
+  next_url: /ihr-besuch/
+  next_label: Informationen für Ihren Besuch

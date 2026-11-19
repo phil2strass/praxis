@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>{{ seo.url }}</loc></url>
+  {% for page in pages['items'] %}<url><loc>{{ seo.url.rstrip('/') }}/{{ page.slug }}/</loc></url>{% endfor %}
+  {% for slug in ['impressum', 'datenschutz', 'bfsg'] %}<url><loc>{{ seo.url.rstrip('/') }}/{{ slug }}/</loc></url>{% endfor %}
+</urlset>

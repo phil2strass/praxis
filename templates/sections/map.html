@@ -1,0 +1,17 @@
+<section class="container location-section" aria-labelledby="map-title">
+  <p class="eyebrow">Kontakt & Anfahrt</p>
+  <h2 id="map-title">Hier finden Sie unsere Praxis.</h2>
+  <p>{{ practice.street }} · {{ practice.postal_code }} {{ practice.city }}</p>
+  <div class="location-card">
+    <div class="map-intro">
+    <button id="expand-map" class="button" type="button" aria-haspopup="dialog" aria-controls="map-dialog" hidden>Karte groß ansehen ↗</button>
+    <noscript><p>Für die interaktive Karte aktivieren Sie bitte JavaScript. Die Adresse steht oben. Anfahrtshinweise finden Sie auf der Kontaktseite.</p></noscript></div>
+    <div id="practice-map" role="region" aria-label="Karte: Standort der Hausarztpraxis" data-latitude="{{ practice.map.latitude }}" data-longitude="{{ practice.map.longitude }}" data-style="{{ practice.map.style }}" data-label="{{ practice.name }} · {{ practice.street }}"></div>
+    <p id="map-status" role="status"></p>
+    <p class="map-directions"><a href="/kontakt/#anfahrt">Anfahrt mit der Stadtbahn</a></p>
+  </div>
+  <dialog id="map-dialog" class="map-dialog" aria-labelledby="map-dialog-title">
+    <div class="map-dialog-header"><h2 id="map-dialog-title">Standort unserer Praxis</h2><button id="close-map" type="button" autofocus aria-label="Karte schließen">Schließen <span aria-hidden="true">×</span></button></div>
+    <div id="map-dialog-content"></div>
+  </dialog>
+</section>
