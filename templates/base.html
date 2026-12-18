@@ -3,6 +3,7 @@
 {% if name == 'phone' %}<path d="M8 3H4a1 1 0 0 0-1 1c0 9.4 7.6 17 17 17a1 1 0 0 0 1-1v-4l-5-2-2 2a15 15 0 0 1-6-6l2-2Z"/>
 {% elif name == 'pin' %}<path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/>
 {% elif name == 'clock' %}<circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/>
+{% elif name == 'calendar' %}<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/>
 {% elif name == 'document' %}<path d="M14 3H5v18h14V8Zm0 0v5h5M8 12h8M8 16h6"/>
 {% else %}<path d="M4 12h15m-6-6 6 6-6 6"/>{% endif %}
 </svg>
@@ -27,10 +28,11 @@
 <header class="site-header"><div class="container header-inner">
 <a class="brand" href="/" aria-label="{{ practice.name }}"><span><span class="brand-small">Hausarztpraxis</span><span class="brand-name">{% for part in practice.brand.split('&') %}{{ part|trim }}{% if not loop.last %}<span class="brand-amp"> &amp; </span>{% endif %}{% endfor %}</span></span></a>
 <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">{{ ui.menu }} <span aria-hidden="true">☰</span></button>
-<nav id="navigation" aria-label="{{ ui.menu }}">{% for link in navigation.main %}<a href="{{ link.href }}"{% if current_path == link.href %} aria-current="page"{% endif %}>{{ link.label }}</a>{% endfor %}</nav>
+<nav id="navigation" aria-label="{{ ui.menu }}">{% for link in navigation.main %}<a href="{{ link.href }}"{% if current_path == link.href %} aria-current="page"{% endif %}>{{ link.label }}</a>{% endfor %}{% if practice.appointment_url %}<a class="nav-appointment" href="{{ practice.appointment_url }}" rel="noreferrer">{{ ui.appointment_short }}</a>{% endif %}</nav>
 <a class="header-call" href="{{ practice.phone_uri }}">{{ icon('phone') }}<span>{{ practice.phone }}</span></a>
 </div>
-<div class="quick-access" role="navigation" aria-label="{{ ui.quick_label }}">
+<div class="quick-access{% if practice.appointment_url %} has-appointment{% endif %}" role="navigation" aria-label="{{ ui.quick_label }}">
+  {% if practice.appointment_url %}<a href="{{ practice.appointment_url }}" rel="noreferrer" aria-label="{{ ui.appointment }}">{{ icon('calendar') }}{{ ui.quick_appointment }}</a>{% endif %}
   <a href="{{ practice.phone_uri }}">{{ icon('phone') }}{{ ui.quick_call }}</a>
   <a href="/#sprechzeiten">{{ icon('clock') }}{{ ui.quick_hours }}</a>
   <a href="/kontakt/#anfahrt">{{ icon('pin') }}{{ ui.quick_directions }}</a>

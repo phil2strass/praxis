@@ -91,6 +91,11 @@
 
 /* Shared page navigation and shorter, editorial homepage. */
 #navigation a[aria-current=page]{color:var(--green);text-decoration:underline;text-underline-offset:8px;text-decoration-thickness:2px}
+.nav-appointment{color:var(--green);font-weight:600}
+.visit-appointment{margin-top:24px}
+.contact-actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px 24px;margin-top:26px}
+.contact-intro .contact-actions .button{margin-top:0}
+@media(max-width:639px){.quick-access.has-appointment a{flex-direction:column;gap:3px;padding:8px 4px;line-height:1.4}}
 .header-inner nav{gap:18px}
 .header-inner nav a{white-space:nowrap}
 .page-heading{padding-block:35px 48px;border-bottom:1px solid var(--line)}

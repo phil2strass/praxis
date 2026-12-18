@@ -90,6 +90,13 @@ sections:
   - Der eingesetzte E-Mail-Anbieter, zugriffsberechtigte Dienstleister und die konkreten
     Speicher- und Löschregeln müssen noch ergänzt werden. Eine pauschale Löschfrist
     wird hier nicht behauptet.
+- id: terminbuchung
+  title: Online-Terminbuchung
+  paragraphs:
+  - Über die Links zur Online-Terminbuchung gelangen Sie zum externen Buchungsportal
+    arzt-direkt. Die Buchungsseite wird erst beim Aufrufen des Links geladen.
+    Ihre Angaben zur Terminbuchung machen Sie direkt im Buchungsportal.
+  - Bitte beachten Sie dort die Hinweise zur Datenverarbeitung.
 - id: speicherung
   title: Empfänger und Speicherdauer
   paragraphs:

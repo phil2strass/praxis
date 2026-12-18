@@ -9,7 +9,7 @@ email: info@praxis-schaefer-stocker.de
 timezone: Europe/Berlin
 source: https://praxis-schaefer-stocker.de/kontakt/
 verified_on: '2026-11-03'
-appointment_url: null
+appointment_url: https://app.arzt-direkt.de/hausarztpraxis-schaefer-stocker/booking
 directions_url: /kontakt/#anfahrt
 hero:
   eyebrow: Ihre Hausarztpraxis in Freiburg

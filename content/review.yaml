@@ -16,6 +16,8 @@ sources:
   scope: Bestehende Erklärung betrifft bisherige Technik
 - url: https://praxis-schaefer-stocker.de/bfsg/
   scope: Bestehende Erklärung, nicht auf den Entwurf übertragbar
+- url: https://app.arzt-direkt.de/hausarztpraxis-schaefer-stocker/booking
+  scope: Online-Terminbuchung der Praxis, Start der Buchungsstrecke am 18.12.2026 geprüft
 legal_facts:
   entity_as_published: Berufsausübungsgemeinschsaft Dr. med. Nora Schäfer und Philipp
     Stocker GbR
@@ -25,7 +27,6 @@ legal_facts:
 to_confirm:
 - Freigegebene Praxis- und Teamfotos mit Nutzungsrechten fehlen. Naturmotiv ist nur
   ein gekennzeichneter Bildplatzhalter.
-- 'Terminbuchungsbutton der Quelle verweist auf #. Kein Buchungsanbieter bestätigt.'
 - Externe sichere Anbieter für Rezept und Überweisung konfigurieren; bisherige Formulare
   werden nicht übernommen.
 - Rezeptseite enthält X/Y/Z statt Abholfristen. Keine Fristen übernommen.

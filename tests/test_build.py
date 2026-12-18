@@ -5,6 +5,7 @@ from urllib.parse import urlsplit
 import tempfile
 import unittest
 from zoneinfo import ZoneInfo
+import yaml
 from generator.build import active, boundary, build, safe_url
 
 class Links(HTMLParser):
@@ -28,14 +29,17 @@ class BuildTests(unittest.TestCase):
                 if link.startswith('#'):self.assertIn(link[1:],parser.ids)
             for asset in parser.assets:self.assertTrue((Path(a)/urlsplit(asset).path.lstrip('/')).is_file(),asset)
     def test_all_pages_have_resolving_internal_navigation(self):
+        appointment_url = yaml.safe_load((Path(__file__).resolve().parents[1] / 'content/practice.yaml').read_text())['appointment_url']
         with tempfile.TemporaryDirectory() as output:
             root = build(output)
             for page in root.rglob('*.html'):
                 parsed = Links()
                 parsed.feed(page.read_text())
+                if appointment_url:
+                    self.assertIn(appointment_url, parsed.links, page)
                 for href in parsed.links:
                     url = urlsplit(href)
-                    if url.scheme in ('tel', 'mailto'):
+                    if url.scheme in ('tel', 'mailto') or href == appointment_url:
                         continue
                     self.assertFalse(url.scheme or url.netloc, (page, href))
                     self.assertTrue(href, page)

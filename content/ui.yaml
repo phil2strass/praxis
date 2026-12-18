@@ -2,6 +2,7 @@ skip: Zum Inhalt springen
 menu: Menü
 call: Praxis anrufen
 appointment: Termin online buchen
+appointment_short: Termin buchen
 location: Freiburg im Breisgau
 hours: Sprechzeiten
 address: Hier finden Sie uns
@@ -37,6 +38,7 @@ to: bis
 preview: Gestaltungsentwurf · Praxisfotos und rechtliche Inhalte noch freizugeben
 quick_label: Schnell zum Ziel
 quick_call: Anrufen
+quick_appointment: Termin
 quick_hours: Sprechzeiten
 quick_directions: Anfahrt
 home: Startseite
