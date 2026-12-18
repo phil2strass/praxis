@@ -3,7 +3,7 @@
     <p class="eyebrow">{{ visit.eyebrow }}</p>
     <h2 id="visit-title">{% for line in visit.title.split('\n') %}{{ line }}{% if not loop.last %}<br>{% endif %}{% endfor %}</h2>
     <p>{{ visit.intro }}</p>
-    {% if practice.appointment_url %}<a class="button visit-appointment" href="{{ practice.appointment_url }}" rel="noreferrer">{{ ui.appointment }} {{ icon('arrow') }}</a>{% endif %}
+    {% if practice.appointment_url %}{{ appointment_button(ui.appointment, 'visit-appointment', true) }}{% endif %}
     <div class="visit-contact"><h3>{{ visit.questions_title }}</h3><p>{{ visit.questions_text }}</p>
       <a class="text-link" href="{{ practice.phone_uri }}">{{ visit.phone_label }} {{ icon('arrow') }}</a>
     </div>
