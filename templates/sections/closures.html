@@ -1,1 +1,22 @@
-{% if upcoming_closures %}<section class="container closure-notice" aria-label="{{ ui.closure_label }}"><h2>{{ ui.closure_label }}</h2>{% for closure in upcoming_closures %}<article><h3>{{ closure.title }}</h3><p>{{ closure.start|german_date }} {{ ui.to }} {{ closure.end|german_date }}</p><p>{{ closure.text }}</p>{% for substitute in closure.get('substitutes', []) %}<p>{{ ui.substitute_label }}: {{ substitute.name }} · {{ substitute.address }} · <a href="{{ substitute.phone_uri }}">{{ substitute.phone }}</a></p>{% endfor %}</article>{% endfor %}</section>{% endif %}
+{% if schedule_notices %}
+<section class="container closure-notice" aria-label="{{ ui.closure_label }}">
+  <h2>{{ ui.closure_label }}</h2>
+  {% for period in schedule_notices %}
+  <article>
+    <p><time datetime="{{ period.start }}">{{ period.start|german_date }}</time> {{ ui.to }} <time datetime="{{ period.end }}">{{ period.end|german_date }}</time></p>
+    <div>
+      <h3>{{ period.title }}</h3>
+      {% for substitute in period.get('substitutes', []) %}
+      <p>{{ ui.substitute_label }}: {{ substitute.name }} · {{ substitute.address }} · <a href="{{ substitute.phone_uri }}">{{ substitute.phone }}</a></p>
+      {% endfor %}
+      {% if period.text is defined %}<p>{{ period.text }}</p>{% endif %}
+    </div>
+  </article>
+  {% endfor %}
+  <div class="closure-contacts">
+    {% for emergency in practice.emergencies %}
+    <p>{{ emergency.label }}: <a href="{{ emergency.url }}">{{ emergency.number }}</a></p>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}

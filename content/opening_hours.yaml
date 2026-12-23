@@ -31,4 +31,23 @@ days:
   slots:
   - - 08:30
     - '12:30'
-closures: []
+regular_periods:
+- start: '2026-12-28'
+  end: '2026-12-30'
+  title: Regulär geöffnet
+closures:
+- start: '2026-12-24'
+  end: '2026-12-27'
+  title: Über Weihnachten geschlossen
+- start: '2026-12-31'
+  end: '2027-01-03'
+  title: Über Silvester und Neujahr geschlossen
+- start: '2027-01-04'
+  end: '2027-01-05'
+  title: Praxisurlaub
+  substitutes:
+  - name: Dr. Saiger und Dr. Markert
+    address: Carl-Kistner-Straße 31–33, 79115 Freiburg
+    phone: '0761 491230'
+    phone_uri: 'tel:+49761491230'
+  text: Ab Donnerstag, dem 07.01.2027, sind wir wieder wie gewohnt für Sie da.

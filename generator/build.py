@@ -47,14 +47,15 @@ def build(output=None, as_of=None):
         raise ValueError('Timezone mismatch')
     instant = boundary(as_of or seo['build_date'], zone)
     data['active_announcements'] = [a for a in data['announcements']['items'] if active(a, instant, zone)]
-    data['upcoming_closures'] = []
-    for closure in hours['closures']:
-        active(closure, instant, zone)  # validate date order
-        if not closure.get('start') or not closure.get('end'):
-            raise ValueError('Closures require start and end dates')
-        if boundary(closure['end'], zone, True) >= instant:
-            data['upcoming_closures'].append(closure)
-        for substitute in closure.get('substitutes', []):
+    data['schedule_notices'] = []
+    periods = hours['closures'] + hours.get('regular_periods', [])
+    for period in sorted(periods, key=lambda item: str(item.get('start'))):
+        active(period, instant, zone)  # validate date order
+        if not period.get('start') or not period.get('end'):
+            raise ValueError('Schedule notices require start and end dates')
+        if boundary(period['end'], zone, True) >= instant:
+            data['schedule_notices'].append(period)
+        for substitute in period.get('substitutes', []):
             safe_url(substitute['phone_uri'])
     for link in data['navigation']['main'] + data['navigation']['legal']:
         safe_url(link['href'])
